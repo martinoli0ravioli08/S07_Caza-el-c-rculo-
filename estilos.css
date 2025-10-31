@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --fondo: #ff81ca;
+    --texto: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+      font-family:'Helvetica', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+.tarjeta {
+    width: 100vw;
+    background: rgb(255, 139, 193);
+    height: 100vh;
+}
+
+#barra-controles {
+    display: flex;
+    gap: .5rem;
+    margin: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: .6rem .9rem;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: hsl(323, 100%, 91%);
+    cursor: pointer;
+}
+
+#contenedor-p5 {
+    width: 100%;
+}
+
+#contenedor {
+  display: flex;
+  justify-content: center;  /* centra horitzontal */
+  align-items: center;      /* centra vertical dins del div si vols */
+  margin: 0 auto;           /* centrat respecte al body */
+  width: 100%;              /* ocupa tot l’ample del parent */
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centra horitzontal */
+  justify-content: center;  /* centra vertical */
+  gap: 1.5rem;
+  min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    font-size: 4em;
+    margin: auto;
+}
+
+div {
+    text-align: center;
+    justify-content: center;
+    font-size: 90%;
+    margin: auto;
+}
+
